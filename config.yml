@@ -1,0 +1,12 @@
+# How much speed the ghost spear gives while it is in your main hand.
+#
+# mode: levels
+#   amount is in "Speed effect levels". 2 = same as Speed II (+40% walking speed).
+#   Each level adds 20% of your base speed.
+#
+# mode: flat
+#   amount is added directly to the movement speed attribute.
+#   WARNING: normal walking speed is only 0.1, so a flat +2 is about 21x faster
+#   than normal. Use small numbers like 0.05 to 0.3 if you pick this.
+mode: levels
+amount: 2

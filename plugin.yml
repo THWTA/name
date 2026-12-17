@@ -1,0 +1,16 @@
+name: SpearGhost
+version: '${project.version}'
+main: dev.spearghost.SpearGhost
+api-version: '1.21'
+description: /spearghost gives the spear you are holding a movement speed bonus
+
+commands:
+  spearghost:
+    description: Toggle the movement speed bonus on the spear in your main hand
+    usage: /spearghost
+    permission: spearghost.use
+
+permissions:
+  spearghost.use:
+    description: Use /spearghost
+    default: true
